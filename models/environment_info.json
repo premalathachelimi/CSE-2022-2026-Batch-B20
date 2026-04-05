@@ -1,0 +1,43 @@
+{
+    "project_name": "Driver Drowsiness Detection using Hybrid Quantum-Classical Deep Learning",
+    "date_created": "2026-01-14 12:26:13",
+    "python_version": "3.12.12",
+    "platform": "Linux-6.6.105+-x86_64-with-glibc2.35",
+    "core_libraries": {
+        "tensorflow": "2.19.0",
+        "keras": "3.10.0",
+        "pennylane": "0.44.0",
+        "numpy": "2.0.2",
+        "pandas": "2.2.2",
+        "matplotlib": "3.10.0",
+        "seaborn": "0.13.2",
+        "scikit-learn": "1.6.1",
+        "opencv": "4.12.0"
+    },
+    "hardware": {
+        "gpu_available": true,
+        "gpu_count": 1,
+        "gpu_names": [
+            "/physical_device:GPU:0"
+        ]
+    },
+    "quantum_config": {
+        "device": "default.qubit",
+        "qubits": 4,
+        "interface": "tensorflow"
+    },
+    "model_config": {
+        "image_size": 64,
+        "batch_size": 32,
+        "color_mode": "grayscale",
+        "dataset": "MRL Eye Dataset",
+        "total_samples": 4000
+    },
+    "model_performance": {
+        "classical_accuracy": 0.9962499737739563,
+        "hybrid_accuracy": 0.9512500166893005,
+        "hybrid_precision": 0.981333315372467,
+        "hybrid_recall": 0.9200000166893005,
+        "hybrid_auc": 0.9907499551773071
+    }
+}

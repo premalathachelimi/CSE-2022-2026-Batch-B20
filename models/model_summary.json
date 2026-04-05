@@ -1,0 +1,16 @@
+{
+    "project": "Driver Drowsiness Detection",
+    "approach": "Hybrid Quantum-Classical Deep Learning",
+    "dataset": "MRL Eye Dataset",
+    "total_images": 4000,
+    "image_size": "64x64",
+    "color_mode": "grayscale",
+    "quantum_qubits": 4,
+    "classical_accuracy": 0.9962499737739563,
+    "hybrid_accuracy": 0.9512500166893005,
+    "hybrid_precision": 0.981333315372467,
+    "hybrid_recall": 0.9200000166893005,
+    "hybrid_auc": 0.9907499551773071,
+    "classical_model_file": "drowsiness_classical_best.keras",
+    "hybrid_model_file": "drowsiness_hybrid_quantum.keras"
+}
